@@ -1,0 +1,126 @@
+
+:root {
+    --background-color: #f0f4f8;
+    --card-color-start: #0876b5;
+    --card-color-end: #1799bf;
+    --text-color: #ffffff;
+    --border-color: rgba(255, 255, 255, 0.3);
+    --border-radius: 12px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--background-color);
+    font-family: Arial, sans-serif;
+}
+
+.weather-card {
+    container-type: inline-size;
+
+    width: 100%;
+    max-width: 800px;
+    padding: 30px;
+
+    color: var(--text-color);
+    background: linear-gradient(
+        160deg,
+        var(--card-color-start),
+        var(--card-color-end)
+    );
+
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.weather-header {
+    text-align: center;
+}
+
+.weather-header h1 {
+    margin: 0 0 30px;
+    font-size: 2rem;
+}
+
+/* Main layout */
+
+.weather-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+}
+
+.weather-temperature,
+.weather-condition,
+.weather-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px;
+}
+
+.weather-condition {
+    border-left: 1px solid var(--border-color);
+    border-right: 1px solid var(--border-color);
+}
+
+/* Weather data */
+
+#temperature {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+#weather-icon {
+    font-size: 4rem;
+}
+
+#weather-description {
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Footer */
+
+.weather-footer {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.weather-footer a {
+    color: inherit;
+}
+
+/* Responsive layout */
+
+@container (max-width: 500px) {
+
+    .weather-content {
+        grid-template-columns: 1fr;
+    }
+
+    .weather-condition {
+        order: -1;
+        border: none;
+    }
+
+    .weather-details {
+        border-top: 1px solid var(--border-color);
+        margin-top: 15px;
+        padding-top: 20px;
+    }
+
+}

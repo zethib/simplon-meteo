@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Application météo</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="meteo.js" defer></script>
+</head>
+<body>
+
+    <main class="weather-card">
+
+        <header class="weather-header">
+            <h1 id="city">Chargement...</h1>
+        </header>
+
+        <section class="weather-content" aria-label="Météo actuelle">
+
+            <div class="weather-temperature">
+                <span id="temperature">-- °C</span>
+                <span>Ressenti : <span id="feels-like">-- °C</span></span>
+            </div>
+
+            <div class="weather-condition">
+                <span id="weather-icon" aria-hidden="true"></span>
+                <span id="weather-description">--</span>
+            </div>
+
+            <div class="weather-details">
+                <span>Vent : <span id="wind">-- km/h</span></span>
+                <span>Humidité : <span id="humidity">-- %</span></span>
+            </div>
+
+        </section>
+
+        <footer class="weather-footer">
+            <p>Dernière actualisation : <span id="last-update">--</span></p>
+            <a href="https://open-meteo.com/">Source : Open-Meteo</a>
+        </footer>
+
+    </main>
+
+</body>
+</html>
