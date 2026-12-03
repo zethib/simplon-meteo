@@ -2,6 +2,10 @@
 
 Mini-projet réalisé dans le cadre de la candidature à la formation CDA Simplon / DSI.
 
+## Démonstration
+
+https://zethib.github.io/simplon-meteo/
+
 ## Fonctionnalités
 
 - Affichage de la météo actuelle
